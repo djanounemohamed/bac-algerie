@@ -1,0 +1,82 @@
+[
+  {
+    "code": "arabic",
+    "name": "اللغة العربية وآدابها"
+  },
+  {
+    "code": "mathematics",
+    "name": "الرياضيات"
+  },
+  {
+    "code": "french",
+    "name": "اللغة الفرنسية"
+  },
+  {
+    "code": "english",
+    "name": "اللغة الإنجليزية"
+  },
+  {
+    "code": "physics",
+    "name": "العلوم الفيزيائية"
+  },
+  {
+    "code": "natural-sciences",
+    "name": "علوم الطبيعة والحياة"
+  },
+  {
+    "code": "history-geography",
+    "name": "التاريخ والجغرافيا"
+  },
+  {
+    "code": "islamic",
+    "name": "العلوم الإسلامية"
+  },
+  {
+    "code": "philosophy",
+    "name": "الفلسفة"
+  },
+  {
+    "code": "tamazight",
+    "name": "اللغة الأمازيغية"
+  },
+  {
+    "code": "technology",
+    "name": "التكنولوجيا والهندسة"
+  },
+  {
+    "code": "civil-engineering",
+    "name": "الهندسة المدنية"
+  },
+  {
+    "code": "electrical-engineering",
+    "name": "الهندسة الكهربائية"
+  },
+  {
+    "code": "mechanical-engineering",
+    "name": "الهندسة الميكانيكية"
+  },
+  {
+    "code": "process-engineering",
+    "name": "هندسة الطرائق"
+  },
+  {
+    "code": "economics",
+    "name": "الاقتصاد والمناجمنت"
+  },
+  {
+    "code": "accounting",
+    "name": "التسيير المحاسبي والمالي"
+  },
+  {
+    "code": "law",
+    "name": "القانون"
+  },
+  {
+    "code": "third-language",
+    "name": "اللغة الأجنبية الثالثة"
+  },
+  {
+    "code": "arts",
+    "name": "الفنون"
+  }
+]

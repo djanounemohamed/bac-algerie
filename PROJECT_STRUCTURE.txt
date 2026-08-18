@@ -1,0 +1,26 @@
+bac-algerie/
+├── index.html
+├── vercel.json
+├── css/
+│   └── style.css
+├── js/
+│   └── app.js
+├── data/
+│   ├── subjects.json
+│   ├── streams.json
+│   ├── source_catalog.json
+│   ├── 2026.json ... 2000.json
+├── exams/
+│   └── YEAR/STREAM/SUBJECT/exam.pdf
+└── corrections/
+    └── YEAR/STREAM/SUBJECT/correction.pdf
+
+STREAM أمثلة:
+- experimental-sciences
+- mathematics
+- technical-mathematics
+- management-economics
+- literature-philosophy
+- foreign-languages
+- arts
+- legacy (سنوات 2000–2007)

@@ -1,0 +1,148 @@
+[
+  {
+    "code": "experimental-sciences",
+    "name": "علوم تجريبية",
+    "from": 2008,
+    "subjects": [
+      "natural-sciences",
+      "physics",
+      "mathematics",
+      "arabic",
+      "french",
+      "english",
+      "history-geography",
+      "islamic",
+      "philosophy",
+      "tamazight"
+    ]
+  },
+  {
+    "code": "mathematics",
+    "name": "رياضيات",
+    "from": 2008,
+    "subjects": [
+      "mathematics",
+      "physics",
+      "natural-sciences",
+      "arabic",
+      "french",
+      "english",
+      "history-geography",
+      "islamic",
+      "philosophy",
+      "tamazight"
+    ]
+  },
+  {
+    "code": "technical-mathematics",
+    "name": "تقني رياضي",
+    "from": 2008,
+    "subjects": [
+      "mathematics",
+      "physics",
+      "technology",
+      "civil-engineering",
+      "electrical-engineering",
+      "mechanical-engineering",
+      "process-engineering",
+      "arabic",
+      "french",
+      "english",
+      "history-geography",
+      "islamic",
+      "philosophy",
+      "tamazight"
+    ]
+  },
+  {
+    "code": "management-economics",
+    "name": "تسيير واقتصاد",
+    "from": 2008,
+    "subjects": [
+      "economics",
+      "accounting",
+      "law",
+      "mathematics",
+      "arabic",
+      "french",
+      "english",
+      "history-geography",
+      "islamic",
+      "philosophy",
+      "tamazight"
+    ]
+  },
+  {
+    "code": "literature-philosophy",
+    "name": "آداب وفلسفة",
+    "from": 2008,
+    "subjects": [
+      "arabic",
+      "philosophy",
+      "history-geography",
+      "french",
+      "english",
+      "islamic",
+      "mathematics",
+      "tamazight"
+    ]
+  },
+  {
+    "code": "foreign-languages",
+    "name": "لغات أجنبية",
+    "from": 2008,
+    "subjects": [
+      "arabic",
+      "french",
+      "english",
+      "third-language",
+      "history-geography",
+      "islamic",
+      "philosophy",
+      "mathematics",
+      "tamazight"
+    ]
+  },
+  {
+    "code": "arts",
+    "name": "الفنون",
+    "from": 2024,
+    "subjects": [
+      "arts",
+      "arabic",
+      "french",
+      "english",
+      "history-geography",
+      "islamic",
+      "philosophy",
+      "tamazight"
+    ]
+  },
+  {
+    "code": "legacy",
+    "name": "النظام القديم — جميع الشعب",
+    "from": 2000,
+    "to": 2007,
+    "subjects": [
+      "arabic",
+      "mathematics",
+      "french",
+      "english",
+      "physics",
+      "natural-sciences",
+      "history-geography",
+      "islamic",
+      "philosophy",
+      "tamazight",
+      "technology",
+      "civil-engineering",
+      "electrical-engineering",
+      "mechanical-engineering",
+      "process-engineering",
+      "economics",
+      "accounting",
+      "law",
+      "third-language"
+    ]
+  }
+]

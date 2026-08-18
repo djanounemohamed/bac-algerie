@@ -1,0 +1,221 @@
+{
+  "year": 2001,
+  "certificate": "BAC",
+  "country": "Algeria",
+  "system": "legacy",
+  "exams": [
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "arabic",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/arabic/exam.pdf",
+      "correction": "corrections/2001/legacy/arabic/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "mathematics",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/mathematics/exam.pdf",
+      "correction": "corrections/2001/legacy/mathematics/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "french",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/french/exam.pdf",
+      "correction": "corrections/2001/legacy/french/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "english",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/english/exam.pdf",
+      "correction": "corrections/2001/legacy/english/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "physics",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/physics/exam.pdf",
+      "correction": "corrections/2001/legacy/physics/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "natural-sciences",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/natural-sciences/exam.pdf",
+      "correction": "corrections/2001/legacy/natural-sciences/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "history-geography",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/history-geography/exam.pdf",
+      "correction": "corrections/2001/legacy/history-geography/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "islamic",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/islamic/exam.pdf",
+      "correction": "corrections/2001/legacy/islamic/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "philosophy",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/philosophy/exam.pdf",
+      "correction": "corrections/2001/legacy/philosophy/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "tamazight",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/tamazight/exam.pdf",
+      "correction": "corrections/2001/legacy/tamazight/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "technology",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/technology/exam.pdf",
+      "correction": "corrections/2001/legacy/technology/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "civil-engineering",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/civil-engineering/exam.pdf",
+      "correction": "corrections/2001/legacy/civil-engineering/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "electrical-engineering",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/electrical-engineering/exam.pdf",
+      "correction": "corrections/2001/legacy/electrical-engineering/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "mechanical-engineering",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/mechanical-engineering/exam.pdf",
+      "correction": "corrections/2001/legacy/mechanical-engineering/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "process-engineering",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/process-engineering/exam.pdf",
+      "correction": "corrections/2001/legacy/process-engineering/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "economics",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/economics/exam.pdf",
+      "correction": "corrections/2001/legacy/economics/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "accounting",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/accounting/exam.pdf",
+      "correction": "corrections/2001/legacy/accounting/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "law",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/law/exam.pdf",
+      "correction": "corrections/2001/legacy/law/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    },
+    {
+      "year": 2001,
+      "stream": "legacy",
+      "subject": "third-language",
+      "title": "موضوع بكالوريا الجزائر 2001",
+      "exam": "exams/2001/legacy/third-language/exam.pdf",
+      "correction": "corrections/2001/legacy/third-language/correction.pdf",
+      "exam_available": false,
+      "correction_available": false,
+      "source": "https://eddirasa.com/bac-2001/"
+    }
+  ],
+  "source": {
+    "name": "Eddirasa",
+    "page": "https://eddirasa.com/bac-2001/"
+  }
+}

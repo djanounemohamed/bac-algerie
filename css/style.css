@@ -1,0 +1,44 @@
+*{box-sizing:border-box}
+:root{--green:#075b3d;--green2:#0b7a51;--dark:#063b2b;--red:#c92d34;--bg:#f4f7f5;--text:#17231e;--muted:#68756f;--card:#fff;--border:#dbe4e0}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Tahoma,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text)}
+.container{width:min(1180px,92%);margin:auto}
+.topbar{background:linear-gradient(135deg,var(--dark),var(--green2));color:#fff;padding:25px 0}
+.header-row,.footer-row{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.topbar h1{margin:0 0 7px;font:900 30px Arial,sans-serif}
+.topbar p{margin:0;color:rgba(255,255,255,.72);font-size:13px}
+.topbar .header-row>span{padding:9px 13px;border:1px solid rgba(255,255,255,.25);border-radius:999px;font:800 12px Arial,sans-serif}
+.hero{text-align:center;padding:54px 0 28px}
+.kicker{display:inline-block;color:var(--green2);font-size:11px;font-weight:800;margin-bottom:12px}
+.hero h2{margin:0 0 11px;font-size:clamp(30px,5vw,50px);letter-spacing:-.04em}
+.hero p{margin:0;color:var(--muted);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 22px}
+.stats div{background:#fff;border:1px solid var(--border);border-radius:12px;padding:15px;text-align:center}
+.stats strong{display:block;color:var(--green);font:900 22px Arial,sans-serif}
+.stats span{font-size:11px;color:var(--muted)}
+.filters{display:grid;grid-template-columns:160px 220px 220px 1fr;gap:12px;background:#fff;padding:18px;border:1px solid var(--border);border-radius:14px;margin-bottom:20px;box-shadow:0 10px 30px rgba(26,62,47,.04)}
+.field{display:flex;flex-direction:column;gap:7px}
+.field label{font-weight:800;font-size:11px;color:#526159}
+select,input{width:100%;height:45px;padding:0 12px;border:1px solid #cfd8d4;border-radius:9px;font-size:13px;background:#fff;color:var(--text)}
+select:focus,input:focus{outline:3px solid #d9eee4;border-color:var(--green2)}
+.notice{margin:0 0 18px;padding:13px 15px;border-right:3px solid #d39b30;border-radius:8px;background:#fff8e9;color:#715716;font-size:12px;line-height:1.8}
+.status{margin:10px 0 18px;color:var(--muted);font-size:12px;font-weight:700}
+.exam-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-bottom:48px}
+.exam-card{background:var(--card);border:1px solid var(--border);border-radius:13px;padding:18px;box-shadow:0 6px 20px rgba(0,0,0,.035);transition:.18s ease}
+.exam-card:hover{transform:translateY(-2px);border-color:#bad3c7;box-shadow:0 15px 30px rgba(24,66,48,.08)}
+.exam-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}
+.exam-top span{padding:5px 8px;border-radius:6px;background:#eff5f2;color:var(--green);font:900 10px Arial,sans-serif}
+.exam-top small{color:#809087;font-size:10px}
+.exam-card h3{margin:0 0 8px;color:var(--green);font-size:16px}
+.exam-meta{color:var(--muted);font-size:11px;line-height:1.8;margin-bottom:15px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:8px;border-radius:7px;text-decoration:none;font-weight:800;font-size:10px}
+.btn-exam{background:var(--green);color:#fff}
+.btn-correction{background:#e9f5ef;color:var(--green);border:1px solid #badbc9}
+.btn-source{grid-column:1/-1;border:1px solid var(--border);color:#57665f;background:#fff}
+.btn.disabled{opacity:.42;pointer-events:none;filter:grayscale(1)}
+footer{background:#062f23;color:#fff;padding:22px 0}
+footer p{margin:0;color:rgba(255,255,255,.62);font-size:11px}
+footer a{color:#fff;font-size:11px;margin-right:15px;text-underline-offset:4px}
+@media(max-width:950px){.filters{grid-template-columns:1fr 1fr}.search-field{grid-column:1/-1}.exam-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.header-row,.footer-row{align-items:flex-start;flex-direction:column}.stats{grid-template-columns:1fr 1fr}.filters{grid-template-columns:1fr}.search-field{grid-column:auto}.exam-grid{grid-template-columns:1fr}.topbar h1{font-size:25px}.hero{padding-top:38px}}
